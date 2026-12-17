@@ -1,0 +1,39 @@
+Package: FounderData
+Title: Backend-Agnostic FST and S3 Data Layer for the Founder Suite
+Version: 0.1.0
+Authors@R: c(
+    person("Brian S", "Yandell",
+           role = c("aut", "cre"),
+           email = "brian.yandell@wisc.edu")
+  )
+Description: Provides a lazy, backend-agnostic data abstraction layer for
+    multi-parent Founder study datasets stored locally or in S3-compatible
+    object storage. Includes multi-process file-locked LRU disk caching,
+    FST row-index sidecar slicing, boot prewarming, unified accessors
+    compatible with legacy in-memory objects, and a generic FST store builder.
+License: MIT + file LICENSE
+URL: https://github.com/byandell-sysgen/FounderData
+BugReports: https://github.com/byandell-sysgen/FounderData/issues
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Depends:
+    R (>= 4.2.0)
+Imports:
+    data.table,
+    filelock,
+    foundr,
+    fst,
+    paws.storage,
+    stats,
+    utils
+Suggests:
+    dplyr,
+    future,
+    future.apply,
+    promises,
+    testthat (>= 3.0.0),
+    withr
+Remotes:
+    byandell-sysgen/foundr
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.2
