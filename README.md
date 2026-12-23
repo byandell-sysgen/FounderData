@@ -1,6 +1,13 @@
-# FounderData
+# FounderData *(Deprecated — Archived)*
 
-`FounderData` is a standalone, backend-agnostic R package providing the lazy FST/S3 data abstraction layer, multi-process LRU disk cache, FST row-index sidecar reader, and FST store builder for the [Founder suite](https://byandell-sysgen.github.io/FounderTools/).
+> [!IMPORTANT]
+> **`FounderData` has been superseded and cleanly split into two repositories:**
+> - **[byandell/dataStore](https://github.com/byandell/dataStore)** — Domain-agnostic local/S3 data access, multi-process `filelock` LRU disk cache, and O(1) FST row-index sidecar slicing (`datastore_config()`, `local_path()`, `read_fst_rows()`, `create_fst_rows_index()`, `prewarm_on_boot()`).
+> - **[byandell-sysgen/foundr](https://github.com/byandell-sysgen/foundr)** — Founder-specific FST store builder and dual-mode accessors (`foundr_config()`, `foundr_local_path()`, `foundr_prewarm_on_boot()`, `foundrStore()`, `foundr_build_fst_store()`, `get_trait_*()`).
+>
+> See the [FounderTools `dataStore` Refactor Guides](https://byandell-sysgen.github.io/FounderTools/guides/datastore/) for migration details.
+
+`FounderData` was a standalone, backend-agnostic R package providing the lazy FST/S3 data abstraction layer, multi-process LRU disk cache, FST row-index sidecar reader, and FST store builder for the [Founder suite](https://byandell-sysgen.github.io/FounderTools/).
 
 ## Features
 
